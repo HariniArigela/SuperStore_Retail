@@ -228,5 +228,5 @@ SQL (MySQL) · Python · Pandas · Data Cleaning · EDA · RFM and K-Means Segme
 **Harini Arigela**
 Data Analytics | SQL | Python | Power BI
 
-LinkedIn: [www.linkedin.com/in/arigela-harini-10b6722ba)
+LinkedIn: [www.linkedin.com/in/arigela-harini-10b6722ba]
 GitHub: [https://github.com//HariniArigela]
