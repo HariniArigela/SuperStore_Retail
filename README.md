@@ -225,8 +225,8 @@ SQL (MySQL) · Python · Pandas · Data Cleaning · EDA · RFM and K-Means Segme
 
 ## 👨‍💻 Author
 
-**Aaran Tuscano**
+**Harini Arigela**
 MBA Business Analytics | SQL | Python | Power BI
 
-LinkedIn: [linkedin.com/in/aaran-tuscano](https://www.linkedin.com/in/aaran-tuscano)
+LinkedIn: [www.linkedin.com/in/arigela-harini-10b6722ba)
 GitHub: [github.com/AaranTuscano](https://github.com/AaranTuscano)
