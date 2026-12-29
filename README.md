@@ -229,4 +229,4 @@ SQL (MySQL) · Python · Pandas · Data Cleaning · EDA · RFM and K-Means Segme
 MBA Business Analytics | SQL | Python | Power BI
 
 LinkedIn: [www.linkedin.com/in/arigela-harini-10b6722ba)
-GitHub: [github.com/AaranTuscano](https://github.com/AaranTuscano)
+GitHub: [https://github.com//HariniArigela]
